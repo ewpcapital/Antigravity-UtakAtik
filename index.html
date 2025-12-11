@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naiman Global | Strategic Consulting & Advisory in Indonesia</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Naiman Global is a premier consulting and advisory firm in Indonesia specializing in business strategy, regulatory affairs, public policy, and government relations.">
+    <meta name="keywords"
+        content="consulting, advisory, Indonesia, business strategy, government relations, regulatory affairs, public policy, investment, Southeast Asia">
+    <meta name="author" content="Naiman Global">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Naiman Global | Strategic Consulting & Advisory">
+    <meta property="og:description"
+        content="Premier consulting firm in Indonesia. We blend deep local context with global standards to turn complexity into opportunity.">
+    <meta property="og:url" content="https://naiman-global.com">
+    <meta property="og:site_name" content="Naiman Global">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo_old.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Parkinsans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo" aria-label="Naiman Global - Home">
+                <img src="logo_old.png" alt="Naiman Global Logo">
+            </a>
+            <div class="nav-links" role="menubar">
+                <a href="about.html" role="menuitem">About</a>
+                <a href="#services" role="menuitem">Services</a>
+                <a href="#why-us" role="menuitem">Why Us</a>
+                <a href="#insights" role="menuitem">Insights</a>
+                <a href="about.html#team" role="menuitem">Team</a>
+                <a href="#contact" class="btn" role="menuitem">Get in Touch</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container">
+        <!-- Three.js Background Canvas -->
+        <canvas id="hero-canvas"></canvas>
+
+        <div class="hero-content">
+            <div class="pill" style="opacity: 0; transform: translateY(20px);">Consulting & Advisory</div>
+
+            <h1 class="hero-title">
+                <span class="d-block">Local Context.</span>
+                <span class="d-block">Global Insights.</span>
+            </h1>
+
+            <p class="hero-sub">We blend deep local context with global standards to turn complexity into opportunity
+                for investors, corporations, and organizations.</p>
+
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-magic">
+                    <span class="btn-text-default">Let's build your strategy</span>
+                    <span class="btn-text-hover">Partner with Us</span>
+                </a>
+                <a href="#services" class="btn"
+                    style="background: white; color: var(--text-main); border: 1px solid #ddd;">Explore Services</a>
+            </div>
+
+            <!-- Stats Infographic -->
+            <div class="hero-stats reveal">
+                <div class="stat-item">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <span class="stat-value">3x</span>
+                        <span class="stat-label">Business Growth</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <div>
+                        <span class="stat-value">200+</span>
+                        <span class="stat-label">Businesses Transformed</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <i class="fas fa-history"></i>
+                    <div>
+                        <span class="stat-value">15+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MARQUEE: PARTNERS -->
+    <div class="marquee-section">
+        <h4 class="marquee-title reveal">Trusted by & Partnered with</h4>
+        <div class="ticker-wrap reveal">
+            <div class="ticker">
+                <div class="ticker-item">GOTO</div>
+                <div class="ticker-item">Traveloka</div>
+                <div class="ticker-item">Bukalapak</div>
+                <div class="ticker-item">KADIN Indonesia</div>
+                <div class="ticker-item">Kemenko Marves</div>
+                <div class="ticker-item">Kementerian BUMN</div>
+                <div class="ticker-item">BKPM</div>
+                <div class="ticker-item">OJK</div>
+                <div class="ticker-item">Bank Indonesia</div>
+                <div class="ticker-item">East Ventures</div>
+                <div class="ticker-item">AC Ventures</div>
+                <div class="ticker-item">Alpha JWC</div>
+                <div class="ticker-item">Sequoia</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="ticker-item">GOTO</div>
+                <div class="ticker-item">Traveloka</div>
+                <div class="ticker-item">Bukalapak</div>
+                <div class="ticker-item">KADIN Indonesia</div>
+                <div class="ticker-item">Kemenko Marves</div>
+                <div class="ticker-item">Kementerian BUMN</div>
+                <div class="ticker-item">BKPM</div>
+                <div class="ticker-item">OJK</div>
+                <div class="ticker-item">Bank Indonesia</div>
+                <div class="ticker-item">East Ventures</div>
+                <div class="ticker-item">AC Ventures</div>
+                <div class="ticker-item">Alpha JWC</div>
+                <div class="ticker-item">Sequoia</div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- SECTION: ABOUT US -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="pill reveal">About</div>
+                <p class="about-statement" id="about-text">
+                    A premier consulting firm in Indonesia, Naiman Global specializes in business, regulatory, public
+                    policy, and government relations consulting, empowering businesses to thrive in Southeast Asia's
+                    dynamic economy.
+                </p>
+                <a href="about.html" class="btn btn-dark reveal" style="margin-top: 40px;">Learn more <i
+                        class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+
+
+        <!-- Main Content Grid -->
+        <div class="container">
+
+            <!-- SECTION: PHILOSOPHY -->
+            <div class="grid-bento section-light" style="margin-bottom: var(--section-gap); padding-top: 80px;">
+                <div class="span-12 reveal" style="text-align: center;">
+                    <div class="pill">Our Values</div>
+                    <h2 class="section-title">Built on three pillars.</h2>
+                </div>
+                <div class="span-4 card reveal">
+                    <div class="step-num">01</div>
+                    <h3>Insightful Strategy</h3>
+                    <p style="margin-top: 10px; color: var(--text-muted);">Lasting business success through insightful
+                        investment strategies and a profound understanding of the policy landscape.</p>
+                </div>
+                <div class="span-4 card card-dark reveal">
+                    <div class="step-num" style="color: rgba(255,255,255,0.1);">02</div>
+                    <h3>Uncompromising Integrity</h3>
+                    <p style="margin-top: 10px; opacity: 0.8;">We are committed to absolute integrity, transparency, and
+                        ethical practices in every single engagement.</p>
+                </div>
+                <div class="span-4 card reveal">
+                    <div class="step-num">03</div>
+                    <h3>Client-Centric</h3>
+                    <p style="margin-top: 10px; color: var(--text-muted);">Your unique objectives are the center of our
+                        strategy. We build relationships based on trust and results.</p>
+                </div>
+            </div>
+
+            <!-- SECTION: SERVICES (Tabbed Interface) -->
+            <section id="services" class="services-section reveal">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 50px;">
+                        <div class="pill">What we do</div>
+                        <h2 class="section-title">How we can help.</h2>
+                    </div>
+
+                    <!-- Tabs Navigation -->
+                    <div class="service-tabs">
+                        <button class="service-tab active" data-tab="tab-investment">Investment & Market Entry</button>
+                        <button class="service-tab" data-tab="tab-policy">Policy & Gov Relations</button>
+                        <button class="service-tab" data-tab="tab-risk">Risk Analysis</button>
+                        <button class="service-tab" data-tab="tab-debt">Debt Restructuring</button>
+                        <button class="service-tab" data-tab="tab-fundraising">Fundraising</button>
+                    </div>
+
+                    <!-- Tab Content Panels -->
+                    <div class="service-panels">
+                        <!-- Panel 1: Investment -->
+                        <div class="service-panel active" id="tab-investment">
+                            <div class="panel-content">
+                                <h3>Investment & Market Entry Strategy</h3>
+                                <p class="panel-desc">Our expert consultants develop tailored strategies for entering
+                                    Indonesia's complex markets, ensuring sustainable growth and minimizing risk.</p>
+                                <ul class="panel-list">
+                                    <li><i class="fas fa-check"></i> Market research and feasibility studies</li>
+                                    <li><i class="fas fa-check"></i> Regulatory navigation and compliance</li>
+                                    <li><i class="fas fa-check"></i> Political risk mapping</li>
+                                    <li><i class="fas fa-check"></i> JV identification</li>
+                                    <li><i class="fas fa-check"></i> Government tender advisory</li>
+                                </ul>
+                            </div>
+                            <div class="panel-image">
+                                <img src="img_service_investment.png" alt="Investment Strategy">
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Policy -->
+                        <div class="service-panel" id="tab-policy">
+                            <div class="panel-content">
+                                <h3>Policy Analysis & Government Relations</h3>
+                                <p class="panel-desc">Navigate the regulatory landscape with confidence through our deep
+                                    government connections and policy expertise.</p>
+                                <ul class="panel-list">
+                                    <li><i class="fas fa-check"></i> Policy monitoring and forecasting</li>
+                                    <li><i class="fas fa-check"></i> Stakeholder mapping and engagement strategy</li>
+                                    <li><i class="fas fa-check"></i> Advocacy and communications support</li>
+                                </ul>
+                            </div>
+                            <div class="panel-image">
+                                <img src="img_service_policy.png" alt="Policy Analysis">
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Risk -->
+                        <div class="service-panel" id="tab-risk">
+                            <div class="panel-content">
+                                <h3>Risk Analysis & Brokerage</h3>
+                                <p class="panel-desc">Identify opportunities and manage risk through comprehensive
+                                    analysis
+                                    and strategic investor matching.</p>
+                                <ul class="panel-list">
+                                    <li><i class="fas fa-check"></i> Investment opportunity mapping</li>
+                                    <li><i class="fas fa-check"></i> Continuous policy and market monitoring</li>
+                                    <li><i class="fas fa-check"></i> Investor matchmaking</li>
+                                </ul>
+                            </div>
+                            <div class="panel-image">
+                                <img src="img_service_risk.png" alt="Risk Analysis">
+                            </div>
+                        </div>
+
+                        <!-- Panel 4: Debt -->
+                        <div class="service-panel" id="tab-debt">
+                            <div class="panel-content">
+                                <h3>Debt Restructuring Services</h3>
+                                <p class="panel-desc">Restore financial stability through expert negotiation and
+                                    strategic
+                                    financial restructuring.</p>
+                                <ul class="panel-list">
+                                    <li><i class="fas fa-check"></i> Creditor negotiation and risk mitigation</li>
+                                    <li><i class="fas fa-check"></i> Financial diagnostics and strategy</li>
+                                    <li><i class="fas fa-check"></i> Stakeholder alignment and communication</li>
+                                </ul>
+                            </div>
+                            <div class="panel-image">
+                                <img src="img_service_debt.png" alt="Debt Restructuring">
+                            </div>
+                        </div>
+
+                        <!-- Panel 5: Fundraising -->
+                        <div class="service-panel" id="tab-fundraising">
+                            <div class="panel-content">
+                                <h3>Fundraising Services</h3>
+                                <p class="panel-desc">Secure the capital you need with our investor network and
+                                    comprehensive fundraising support.</p>
+                                <ul class="panel-list">
+                                    <li><i class="fas fa-check"></i> Capital structure optimization</li>
+                                    <li><i class="fas fa-check"></i> Investor outreach and pitch preparation</li>
+                                    <li><i class="fas fa-check"></i> Due diligence support and negotiation</li>
+                                </ul>
+                            </div>
+                            <div class="panel-image">
+                                <img src="img_service_fundraising.png" alt="Fundraising">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: WHY CHOOSE US (2+3 Grid with Canvas Animations) -->
+            <section id="why-us" class="section-gray">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 50px;">
+                        <div class="pill reveal">The Naiman Advantage</div>
+                        <h2 class="section-title reveal">Why choose us?</h2>
+                        <p class="reveal" style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">
+                            Indonesia's
+                            business and regulatory landscape can be confusing. We help you cut through the noise and
+                            focus
+                            on your goals.</p>
+                    </div>
+
+                    <!-- Row 1: 2 equal boxes -->
+                    <div class="why-grid-row reveal">
+                        <div class="why-card">
+                            <canvas id="canvas-expertise" class="why-canvas"></canvas>
+                            <div class="why-card-content">
+                                <h3>Deep Local Expertise</h3>
+                                <p>Navigate Indonesia's unique regulatory framework with confidence. We offer nuanced
+                                    insights global firms often miss.</p>
+                            </div>
+                        </div>
+                        <div class="why-card">
+                            <canvas id="canvas-contracts" class="why-canvas"></canvas>
+                            <div class="why-card-content">
+                                <h3>Win More Contracts</h3>
+                                <p>Access new clients and government projects with our strategic introductions and
+                                    advocacy
+                                    support.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: 3 equal boxes -->
+                    <div class="why-grid-row why-grid-3 reveal">
+                        <div class="why-card why-card-sm">
+                            <canvas id="canvas-experience" class="why-canvas"></canvas>
+                            <div class="why-card-content">
+                                <h3>Decades of Experience</h3>
+                                <p>Founded by experts from the President's Office and top tech unicorns.</p>
+                            </div>
+                        </div>
+                        <div class="why-card why-card-sm">
+                            <canvas id="canvas-team" class="why-canvas"></canvas>
+                            <div class="why-card-content">
+                                <h3>Your Extended Team</h3>
+                                <p>Think of us like your in-house strategy experts.</p>
+                            </div>
+                        </div>
+                        <div class="why-card why-card-sm">
+                            <canvas id="canvas-clients" class="why-canvas"></canvas>
+                            <div class="why-card-content">
+                                <div style="color: #f5a623; margin-bottom: 5px;">
+                                    <!-- Icon/Animation placeholder is handled by canvas-clients (bubbles -> pulse now) -->
+                                </div>
+                                <h3 style="font-size: 2rem;">Real Impact</h3>
+                                <p>Creating measurable value</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        </div>
+    </section>
+
+    <!-- SECTION: OUR TEAM - Dark Green Background -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="team-grid">
+                <!-- Left: Text Content -->
+                <div class="team-text reveal">
+                    <div class="pill" style="background: rgba(255,255,255,0.15); color: white;">Our Team</div>
+                    <h2 class="section-title" style="color: white; text-align: left;">Decades of
+                        Experience.<br>Strategic Excellence.</h2>
+                    <p style="color: rgba(255,255,255,0.8); line-height: 1.8; margin-bottom: 30px;">
+                        With decades of combined experience, our team are seasoned veterans in regulatory, policy,
+                        political landscape, business, and finance. They have provided companies and policymakers with
+                        strategic insights to improve business investment climate, navigate business environment
+                        complexities, enhance market penetration, and optimize companies' financial conditions.
+                    </p>
+                    <a href="#contact" class="btn-outline-light">Meet Our Team</a>
+                </div>
+
+                <!-- Right: Circular Photos (Single Row) -->
+                <div class="team-photos reveal">
+                    <div class="team-photo-row">
+                        <a href="about.html#team" class="team-photo-wrapper">
+                            <div class="ripple-ring"></div>
+                            <div class="team-photo" style="background-image: url('team_gautama.png');"></div>
+                        </a>
+                        <a href="about.html#team" class="team-photo-wrapper">
+                            <div class="ripple-ring"></div>
+                            <div class="team-photo" style="background-image: url('team_ian.png');"></div>
+                        </a>
+                        <a href="about.html#team" class="team-photo-wrapper">
+                            <div class="ripple-ring"></div>
+                            <div class="team-photo" style="background-image: url('team_eric.jpg');"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: CLIENT WINS - 3D Parallax Carousel -->
+    <section id="portfolio" class="section-gray">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <div class="pill reveal">Success Stories</div>
+                <h2 class="section-title reveal">Client Wins.</h2>
+            </div>
+
+            <!-- 3D Carousel Container -->
+            <div class="parallax-carousel reveal">
+                <div class="carousel-3d" id="carousel3d">
+                    <!-- Card 1: Renewable Energy -->
+                    <div class="card-3d active">
+                        <div class="card-3d-inner">
+                            <div class="card-3d-image">
+                                <img src="img_case_renewable.png" alt="Renewable Energy">
+                            </div>
+                            <div class="card-3d-text">
+                                <div class="card-3d-badge" style="background: #e3fcef; color: #00a854;">Renewable Energy
+                                </div>
+                                <h3 class="card-3d-title">Accelerating Market Entry</h3>
+                                <div class="card-3d-content">
+                                    <div class="case-item">
+                                        <strong>The Client:</strong>
+                                        <p>A Mini-hydro & waste-to-energy company.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Challenge:</strong>
+                                        <p>Navigate Indonesia's complex regulatory framework and secure strategic
+                                            investors.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Solution:</strong>
+                                        <p>Comprehensive regulatory analysis and strategic investor engagement through
+                                            our network.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Sustainability -->
+                    <div class="card-3d">
+                        <div class="card-3d-inner">
+                            <div class="card-3d-image">
+                                <img src="img_case_sustainability.png" alt="Sustainability">
+                            </div>
+                            <div class="card-3d-text">
+                                <div class="card-3d-badge" style="background: #e6f7ff; color: #0047AB;">Sustainability
+                                    Sector</div>
+                                <h3 class="card-3d-title">Shaping Favorable Policy</h3>
+                                <div class="card-3d-content">
+                                    <div class="case-item">
+                                        <strong>The Client:</strong>
+                                        <p>A sustainable company operating in Indonesia.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Challenge:</strong>
+                                        <p>Navigate policy environment to secure long-term growth and license to
+                                            operate.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Solution:</strong>
+                                        <p>Political landscape analysis and multi-faceted policy advocacy strategy.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Hospitality -->
+                    <div class="card-3d">
+                        <div class="card-3d-inner">
+                            <div class="card-3d-image">
+                                <img src="img_case_hospitality.png" alt="Hospitality">
+                            </div>
+                            <div class="card-3d-text">
+                                <div class="card-3d-badge" style="background: #fff0f6; color: #c41d7f;">Hospitality
+                                    Sector</div>
+                                <h3 class="card-3d-title">Restoring Stability & Growth</h3>
+                                <div class="card-3d-content">
+                                    <div class="case-item">
+                                        <strong>The Client:</strong>
+                                        <p>A prominent player in the hospitality industry.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Challenge:</strong>
+                                        <p>Financial distress requiring urgent debt restructuring and expansion
+                                            planning.</p>
+                                    </div>
+                                    <div class="case-item">
+                                        <strong>The Solution:</strong>
+                                        <p>Full financial diagnostic, creditor negotiations, and multi-year expansion
+                                            plan.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Navigation -->
+                <div class="carousel-3d-nav">
+                    <button class="carousel-3d-btn" id="prev3d"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-3d-dots" id="carouselDots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="carousel-3d-btn" id="next3d"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: INSIGHTS & REPORTS - White Background -->
+    <section id="insights" class="services-section" style="background: white; margin-bottom: 0;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <div class="pill reveal">Thought Leadership</div>
+                <h2 class="section-title reveal">Real Experience. Real Insights.</h2>
+            </div>
+            <div class="grid-bento">
+                <div class="span-6 card reveal">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Meeting" class="insight-img">
+                    <div class="insight-meta">Policy & Market Analysis • 5 Mins</div>
+                    <h3>Navigating the 2025 Regulatory Landscape in Indonesia</h3>
+                    <a href="#" class="read-more-link">Read Report <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="span-6 card reveal">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Graph" class="insight-img">
+                    <div class="insight-meta">Investment Strategy • 7 Mins</div>
+                    <h3>Sustainable Growth: Green Energy Opportunities in SEA</h3>
+                    <a href="#" class="read-more-link">Read Report <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: FAQ & CONTACT - Gray Background -->
+    <section id="contact" class="section-gray" style="border-bottom: none;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <div class="pill reveal">Get in Touch</div>
+                <h2 class="section-title reveal">Common Questions & Contact</h2>
+            </div>
+            <div class="grid-bento" style="margin-bottom: var(--section-gap);">
+                <div class="span-5 card reveal">
+                    <h2 style="margin-bottom: 20px;">Your Questions Answered</h2>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <details>
+                                <summary>What industries do you specialize in?</summary>
+                                <p>We focus on energy, infrastructure, technology, and finance sectors in Southeast
+                                    Asia.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item">
+                            <details>
+                                <summary>How do you help with government relations?</summary>
+                                <p>We leverage deep networks and policy expertise to navigate regulatory landscapes and
+                                    advocate for your interests.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item">
+                            <details>
+                                <summary>Can you assist with fundraising?</summary>
+                                <p>Yes, we connect businesses with our network of global investors and help structure
+                                    deals.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item">
+                            <details>
+                                <summary>Do you provide ongoing advisory support?</summary>
+                                <p>Yes, we offer retainer-based advisory services to ensure long-term strategic
+                                    alignment and regulatory compliance.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="span-7 card reveal">
+                    <h2 style="margin-bottom: 10px;">Ready? Let's Connect.</h2>
+                    <form class="contact-form" action="mailto:hadian.hatman@naiman-global.com" method="post"
+                        enctype="text/plain">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" name="name" class="form-input" placeholder="e.g. John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" name="email" class="form-input" placeholder="john@company.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Tell me about your challenge *</label>
+                            <textarea name="message" class="form-input" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="footer-logo">
+                        <img src="logo_old.png" alt="Naiman Global" style="height: 40px; vertical-align: middle;">
+                        <span style="color: white; margin-left: 10px;">NAIMAN GLOBAL</span>
+                    </a>
+                    <p style="color: #888; max-width: 300px; margin-bottom: 20px;">Plaza Mutiara, 8th Fl.<br>
+                        Jl. Dr. Ide Anak Agung Kav. E.1.2<br>
+                        Kuningan Timur – Jakarta Selatan 12950</p>
+                    <p style="color: #888;">
+                        <a href="mailto:hadian.hatman@naiman-global.com"
+                            style="color: var(--primary-blue);">hadian.hatman@naiman-global.com</a><br>
+                        <a href="mailto:gautama.kusuma@naiman-global.com"
+                            style="color: var(--primary-blue);">gautama.kusuma@naiman-global.com</a>
+                    </p>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#">Market Entry</a>
+                        <a href="#">Government Relations</a>
+                        <a href="#">Risk Analysis</a>
+                        <a href="#">Debt Restructuring</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <div class="footer-links">
+                        <a href="#">About Us</a>
+                        <a href="#">Our Team</a>
+                        <a href="#">Insights</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/naiman-global-consulting-advisory" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="border-top: 1px solid #333; padding-top: 40px; margin-top: 40px; text-align: center; color: #666; font-size: 0.9rem;">
+                &copy; 2025 Naiman Global. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
